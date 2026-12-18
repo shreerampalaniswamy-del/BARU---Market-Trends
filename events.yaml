@@ -113,3 +113,34 @@ events:
     tags: [jewellery auction, high jewellery, high jewelry, sotheby's]
     markets: [Global, India, New York]
     source: https://www.sothebys.com/en/buy/auction/2026/high-jewelry-3
+  - date: 2026-12-07
+    name: Bonhams Exceptional Jewels, New York
+    tags: [jewellery auction, high jewellery, high jewelry, bonhams]
+    markets: [Global, India, New York]
+    source: https://hauteliving.com/2026/11/december-auctions-2026/803645/
+  - date: 2026-12-07
+    name: Bulgari announces Laboratorio Bulgari, a new high jewelry workshop in Rome (opening slated for 2028)
+    tags: [bulgari, high jewelry, high jewellery, alta gioielleria]
+    markets: [Italy, Global]
+    source: https://nationaljeweler.com/articles/15563-bulgari-to-open-new-high-jewelry-workshop-in-rome
+  - date: 2026-12-07
+    name: Kim Kardashian says she regrets not buying the Marie-Therese pink diamond (Harper's Bazaar podcast episode of 2 Dec; coverage 7 Dec)
+    tags: [pink diamond, harper's bazaar, kim kardashian, jewellery auction]
+    markets: [Global]
+    source: https://luxurylaunches.com/celebrities/kim-kardashian-regrets-not-buying-this-diamond-12072026.php
+  - date: 2026-12-08
+    name: Sotheby's Pauline Karpidas, The Jewelry Collection, New York (made $25 million; JAR ring $5 million)
+    tags: [jewellery auction, high jewellery, jar, jar jewelry, artist jewellery, art jewellery, sotheby's, chanel]
+    markets: [Global, India, New York]
+    source: https://nationaljeweler.com/articles/15575-pauline-karpidas-jewelry-auction-soars-to-25m-at-sotheby-s
+  - date: 2026-12-10
+    name: Phillips New York Jewels Auction
+    tags: [jewellery auction, high jewellery, high jewelry, phillips]
+    markets: [Global, India, New York]
+    source: https://hauteliving.com/2026/11/december-auctions-2026/803645/
+  - date: 2027-01-07
+    end: 2027-01-11
+    name: IIJS Bharat Signature 2027, Mumbai (Jio World Convention Centre 7-10 Jan; Bombay Exhibition Centre, Goregaon 8-11 Jan)
+    tags: [high jewellery, jewellery trade, bridal jewellery, polki, kundan, jadau, temple jewellery, iijs]
+    markets: [India, Mumbai]
+    source: https://gjepc.org/iijs-signature/show-details.php
