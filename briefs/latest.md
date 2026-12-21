@@ -1,6 +1,6 @@
-# Trend brief, 2026-12-14
+# Trend brief, 2026-12-21
 
-Markets: India, Mumbai, France, New York, Hong Kong, Italy, London, Global. Core terms: High Jewellery, High Jewelry, Contemporary Art, art jewellery, plus local-language terms and 33 theme terms in 8 themes. India and Mumbai come first in the tables; the other markets are leading indicators. Latest data point: 2026-12-14.
+Markets: India, Mumbai, France, New York, Hong Kong, Italy, London, Global. Core terms: High Jewellery, High Jewelry, Contemporary Art, art jewellery, plus local-language terms and 33 theme terms in 8 themes. India and Mumbai come first in the tables; the other markets are leading indicators. Latest data point: 2026-12-21.
 
 *This week* is the 7-day average ending on each source's latest complete day; *last week* is the 7 days before it. A signal is flagged only when it is statistically unusual against its own history (|z| ≥ 2.0), has moved at least 20%, and is not a tiny number.
 
@@ -8,15 +8,16 @@ Markets: India, Mumbai, France, New York, Hong Kong, Italy, London, Global. Core
 
 | Signal | Market | Term | Theme | This week | Last week | Change | z-score | Streak |
 |---|---|---|---|---|---|---|---|---|
-| Google search interest | Mumbai | High Jewellery | Core | 50 | 10 | +403% | +17.2 | up 2w |
-| Google search interest | India | High Jewellery | Core | 39 | 20 | +97% | +5.8 | up 2w |
-| Google search interest | India + Global | artist jewellery | Art and jewellery | 44 | 34 | +30% | +4.2 | up 2w |
-| Google search interest | India | Zoya jewellery | Indian heritage houses | 75 | 60 | +25% | +4.0 | up 2w |
-| Google search interest | Italy | High Jewelry | Core | 28 | 9 | +195% | +10.0 | up 2w |
-| Watched-channel views (new videos) | Houses (international) | Messika | – | 30,982 | 616 | +4930% | +9.0 | up 1w |
-| Google search interest | Hong Kong | Contemporary Art | Core | 55 | 36 | +51% | +4.9 | up 2w |
-| Google search interest | Hong Kong | 當代藝術 | Core (local language) | 51 | 35 | +45% | +4.7 | up 2w |
-| Watched-channel views (new videos) | Media and publications | Harper's Bazaar | – | 161,968 | 118,170 | +37% | +3.5 | up 2w |
+| Google search interest | India | Colombian emerald | Rare stones and materials | 48 | 7 | +596% | +18.8 | up 2w |
+| Google search interest | India | natural pearls | Rare stones and materials | 27 | 13 | +108% | +6.9 | up 2w |
+| Google search interest | Mumbai | Contemporary Art | Core | 46 | 32 | +44% | +4.7 | up 2w |
+| Google search interest | India | Sabyasachi jewellery | Indian heritage houses | 82 | 67 | +23% | +4.0 | up 2w |
+| Google search interest | India | padparadscha | Rare stones and materials | 14 | 12 | +22% | +3.9 | up 2w |
+| Google search interest | India | Amrapali | Indian heritage houses | 72 | 52 | +39% | +2.4 | up 1w |
+| Google search interest | Global | JAR jewelry | International houses | 31 | 6 | +432% | +12.2 | up 2w |
+| Google search interest | France | High Jewelry | Core | 25 | 9 | +181% | +9.5 | up 2w |
+| Google search interest | Italy | alta gioielleria | Core (local language) | 71 | 49 | +46% | +4.7 | up 2w |
+| Google search interest | Global | lab grown diamond | Rare stones and materials | 59 | 46 | +29% | +3.7 | up 2w |
 
 ## Cooling
 
@@ -34,72 +35,72 @@ Week-over-week change in search interest and news coverage for each theme term, 
 
 | Term | India: search | Global: search |
 |---|---|---|
-| sculptural jewellery | low volume | low volume |
-| artist jewellery | +30% ▲ | +218% ▲ |
+| sculptural jewellery | no data | low volume |
+| artist jewellery | -61% | -73% |
 
 ### Rare stones and materials
 
 | Term | India: search | Global: search |
 |---|---|---|
-| Colombian emerald | -26% | new |
-| Kashmir sapphire | low volume | no data |
-| padparadscha | -54% | +17% |
-| natural pearls | low volume | -36% |
-| fancy colour diamond | low volume | no data |
-| lab grown diamond | +8% | +6% |
+| Colombian emerald | +596% ▲ | new |
+| Kashmir sapphire | -29% | no data |
+| padparadscha | +22% ▲ | +16% |
+| natural pearls | +108% ▲ | -63% |
+| fancy colour diamond | no data | no data |
+| lab grown diamond | -10% | +29% ▲ |
 
 ### Heritage and craft
 
 | Term | India: search | Global: search |
 |---|---|---|
-| polki | -6% | -11% |
-| kundan | -9% | +9% |
-| jadau | -11% | low volume |
-| temple jewellery | -11% | low volume |
-| heirloom jewellery | new | no data |
+| polki | +3% | +2% |
+| kundan | -5% | -5% |
+| jadau | -8% | low volume |
+| temple jewellery | -12% | +0% |
+| heirloom jewellery | no data | no data |
 
 ### Bespoke and provenance
 
 | Term | India: search | Global: search |
 |---|---|---|
-| bespoke jewellery | new | -8% |
-| jewellery auction | -39% | -8% |
+| bespoke jewellery | -2% | -19% |
+| jewellery auction | -52% | -7% |
 
 ### Occasions and value
 
 | Term | India: search | Global: search |
 |---|---|---|
-| bridal jewellery | -9% | +1% |
-| jewellery investment | -9% | no data |
+| bridal jewellery | -10% | -20% |
+| jewellery investment | -4% | no data |
 
 ### International houses
 
 | Term | India: search | Global: search |
 |---|---|---|
-| Cartier | -5% | +5% |
-| Van Cleef | -1% | -3% |
+| Cartier | +11% | +5% |
+| Van Cleef | +5% | +10% |
 | Bulgari | -7% | low volume |
-| Tiffany | +14% | +4% |
-| Harry Winston | low volume | -11% |
-| Boucheron | -34% | -6% |
-| Buccellati | low volume | -11% |
-| JAR jewelry | +12% | -72% |
+| Tiffany | -22% | -5% |
+| Harry Winston | -30% | +2% |
+| Boucheron | -11% | -12% |
+| Buccellati | low volume | -17% |
+| JAR jewelry | -78% | +432% ▲ |
 
 ### Indian heritage houses
 
 | Term | India: search | Global: search |
 |---|---|---|
-| Sabyasachi jewellery | -15% | no data |
-| Zoya jewellery | +25% ▲ | no data |
-| Gem Palace | +4% | no data |
+| Sabyasachi jewellery | +23% ▲ | no data |
+| Zoya jewellery | -14% | no data |
+| Gem Palace | -40% | no data |
 | Hazoorilal | -8% | no data |
-| Amrapali | -21% | -21% |
+| Amrapali | +39% ▲ | +15% |
 
 ### Hong Kong high jewellers
 
 | Term | India: search | Global: search |
 |---|---|---|
-| Wallace Chan | low volume | low volume |
+| Wallace Chan | no data | low volume |
 | Michelle Ong | low volume | no data |
 | Edmond Chin | low volume | low volume |
 
@@ -107,29 +108,29 @@ Week-over-week change in search interest and news coverage for each theme term, 
 
 | Signal | Market | Term | Theme | This week | Last week | Change | z-score | Streak |
 |---|---|---|---|---|---|---|---|---|
-| Google search interest | India | padparadscha | Rare stones and materials | 13 | 28 | -54% | +1.3 | down 1w |
-| Google search interest | Italy | alta gioielleria | Core (local language) | 10 | 7 | +47% | +1.9 | up 2w |
-| Google search interest | India + Global | jewellery auction | Bespoke and provenance | 30 | 49 | -39% | +1.8 | down 1w |
-| Google search interest | Global | natural pearls | Rare stones and materials | 33 | 52 | -36% | +1.9 | down 1w |
-| Google search interest | India + Global | Boucheron | International houses | 33 | 50 | -34% | +2.0 | down 1w |
-| Google search interest | India | Colombian emerald | Rare stones and materials | 23 | 31 | -26% | +2.3 | down 1w |
-| Google search interest | Global | Amrapali | Indian heritage houses | 21 | 27 | -21% | +2.1 | down 1w |
-| Google search interest | France | haute joaillerie | Core (local language) | 22 | 28 | -21% | +1.9 | down 1w |
+| Watched-channel views (new videos) | Auction houses | Sotheby's | – | 4,832 | 18,390 | -74% | -1.0 | down 2w |
+| Google search interest | India | artist jewellery | Art and jewellery | 11 | 28 | -61% | +1.1 | down 1w |
+| Google search interest | India + Global | jewellery auction | Bespoke and provenance | 22 | 47 | -52% | +1.4 | down 1w |
+| Google search interest | India + Global | High Jewellery | Core | 18 | 37 | -51% | +1.1 | down 1w |
+| Google search interest | India | High Jewelry | Core | 34 | 58 | -41% | +1.7 | down 1w |
+| Google search interest | India | Gem Palace | Indian heritage houses | 39 | 64 | -40% | +1.8 | down 1w |
+| Google search interest | India | Harry Winston | International houses | 47 | 67 | -30% | +2.1 | down 1w |
+| Google search interest | India | Kashmir sapphire | Rare stones and materials | 34 | 48 | -29% | +2.1 | down 1w |
 
 ## Google search interest, week over week by market
 
 | Search term | India | Mumbai | France | New York | Hong Kong | Italy | London | Global |
 |---|---|---|---|---|---|---|---|---|
-| High Jewellery | +97% ▲ | +403% ▲ | low volume | no data | low volume | no data | +2% | +2% |
-| High Jewelry | -7% | new | -79% | -10% | new | +195% ▲ | -5% | -5% |
-| Contemporary Art | low volume | -10% | -18% | -11% | +51% ▲ | -1% | -2% | -2% |
-| art jewellery | -4% | -8% | low volume | no data | no data | no data | -10% | -10% |
-| haute joaillerie | · | · | -21% | · | · | · | · | · |
-| art contemporain | · | · | -15% | · | · | · | · | · |
+| High Jewellery | -51% | low volume | low volume | no data | low volume | no data | -8% | -8% |
+| High Jewelry | -41% | no data | +181% ▲ | -12% | new | low volume | +4% | +4% |
+| Contemporary Art | -18% | +44% ▲ | +1% | -11% | -26% | -13% | -8% | -8% |
+| art jewellery | -11% | -5% | low volume | no data | no data | no data | -13% | -13% |
+| haute joaillerie | · | · | +6% | · | · | · | · | · |
+| art contemporain | · | · | -19% | · | · | · | · | · |
 | 高級珠寶 | · | · | · | · | low volume | · | · | · |
-| 當代藝術 | · | · | · | · | +45% ▲ | · | · | · |
-| alta gioielleria | · | · | · | · | · | +47% | · | · |
-| arte contemporanea | · | · | · | · | · | -10% | · | · |
+| 當代藝術 | · | · | · | · | low volume | · | · | · |
+| alta gioielleria | · | · | · | · | · | +46% ▲ | · | · |
+| arte contemporanea | · | · | · | · | · | -15% | · | · |
 
 ▲ / ▼ = flagged. **·** = term not tracked in that market. **no data** = tracked, but Google returned nothing (volume too low). **low volume** = too few searches to read. Each term is indexed to its own 90-day peak, so compare *changes* across cells, not levels. Mumbai = Maharashtra, New York = New York state, London = England (Google has no city-level data here).
 
@@ -141,63 +142,62 @@ Only videos about jewellery are counted: every video must name jewellery or gems
 
 | Channel | Found as | Subscribers | Jewellery videos of all new (14d) | Views | Top video |
 |---|---|---|---|---|---|
-| Messika | Messika | 5,590 | 5 of 5 | 30,982 | [Zendaya in Messika High Jewelry](https://www.youtube.com/watch?v=zHamBOuu6YI) (29,807 views) |
-| Boucheron | Boucheron | 13,200 | 10 of 10 | 7,921 | [Daisy Edgar-Jones - Quatre - Winter in Paris / Boucheron](https://www.youtube.com/watch?v=FHsRyPDL6Yw) (1,883 views) |
-| Buccellati | Buccellati | 3,080 | 2 of 2 | 675 | [Objects of Wonder - a conversation on art, craftsmanship and Florenti…](https://www.youtube.com/watch?v=KFnwWODk8Lc) (370 views) |
-| Cartier | Cartier | 311,000 | 0 of 2 | 0 | – |
-| Van Cleef & Arpels | Van Cleef & Arpels | 122,000 | 0 of 0 | 0 | – |
-| Bulgari | Bvlgari | 312,000 | 0 of 8 | 0 | – |
-| Tiffany & Co. | Tiffany & Co. | 182,000 | 0 of 5 | 0 | – |
-| Harry Winston | Harry Winston | 16,900 | 0 of 0 | 0 | – |
+| Tiffany & Co. | Tiffany & Co. | 182,000 | 1 of 4 | 3,000,666 | [Tiffany & Co. — Behind The Scenes of HBO’s “The Gilded Age” Season 4](https://www.youtube.com/watch?v=sUy4Q03Alpw) (3,000,666 views) |
+| Messika | Messika | 5,600 | 9 of 9 | 35,417 | [Zendaya in Messika High Jewelry](https://www.youtube.com/watch?v=zHamBOuu6YI) (31,102 views) |
+| Boucheron | Boucheron | 13,200 | 6 of 6 | 7,387 | [Daisy Edgar-Jones - Quatre - Winter in Paris / Boucheron](https://www.youtube.com/watch?v=FHsRyPDL6Yw) (2,435 views) |
+| Bulgari | Bvlgari | 312,000 | 1 of 4 | 1,767 | [Tubogas Sphere: The Perfect Gift / Bvlgari](https://www.youtube.com/watch?v=tf_XL221NYU) (1,767 views) |
+| Harry Winston | Harry Winston | 17,000 | 2 of 2 | 831 | [Step Inside the Harry Winston Wonderland](https://www.youtube.com/watch?v=t8Mha_GMMyk) (631 views) |
+| Cartier | Cartier | 312,000 | 0 of 2 | 0 | – |
+| Van Cleef & Arpels | Van Cleef & Arpels | 123,000 | 0 of 0 | 0 | – |
 | Chopard | Chopard | 18,300 | 0 of 0 | 0 | – |
+| Buccellati | Buccellati | 3,090 | 0 of 0 | 0 | – |
 | Graff | Doony Graff - Topic | 23,800 | 0 of 0 | 0 | – |
 
 ### Houses (India)
 
 | Channel | Found as | Subscribers | Jewellery videos of all new (14d) | Views | Top video |
 |---|---|---|---|---|---|
+| Hazoorilal Legacy | Hazoorilal Legacy | 4,780 | 1 of 1 | 150 | [Legacy Collection 2026-2027](https://www.youtube.com/watch?v=dBSYkPTIxVQ) (150 views) |
 | Zoya | ZOYA - A TATA Product | 10,800 | 0 of 0 | 0 | – |
-| Hazoorilal Legacy | Hazoorilal Legacy | 4,780 | 0 of 0 | 0 | – |
 | Gem Palace | Gem Palace | 724 | 0 of 1 | 0 | – |
 | Sabyasachi Jewellery | SabyasachiOfficial | 195,000 | 0 of 0 | 0 | – |
-| Amrapali Jewels | Amrapali Jewels | 235 | 0 of 0 | 0 | – |
+| Amrapali Jewels | Amrapali Jewels | 236 | 0 of 0 | 0 | – |
 
 ### Houses (Hong Kong)
 
 | Channel | Found as | Subscribers | Jewellery videos of all new (14d) | Views | Top video |
 |---|---|---|---|---|---|
-| Wallace Chan | Wallace Chan | 3,270 | 0 of 0 | 0 | – |
+| Wallace Chan | Wallace Chan | 3,280 | 0 of 0 | 0 | – |
 
 ### Media and publications
 
 | Channel | Found as | Subscribers | Jewellery videos of all new (14d) | Views | Top video |
 |---|---|---|---|---|---|
-| Harper's Bazaar | Harper's BAZAAR | 1,840,000 | 2 of 24 | 161,968 | [#KimKardashian Regrets Not Buying Marie Antoinette’s Pink Diamond](https://www.youtube.com/watch?v=TjE_wrCVtH0) (160,064 views) |
-| Vogue India | VOGUE India | 866,000 | 0 of 3 | 0 | – |
-| Vogue | Vogue | 17,100,000 | 0 of 10 | 0 | – |
-| FashionTV | FashionTV | 826,000 | 0 of 30 | 0 | – |
-| Business of Fashion | The Business of Fashion | 198,000 | 0 of 2 | 0 | – |
+| FashionTV | FashionTV | 826,000 | 2 of 31 | 2,095 | [CHRISTOPHE GUILLARME: Diamonds, Disco & Dangerous Beauty for S/S 27 /…](https://www.youtube.com/watch?v=5Z_lHKi2n9s) (1,409 views) |
+| Vogue India | VOGUE India | 867,000 | 0 of 5 | 0 | – |
+| Vogue | Vogue | 17,100,000 | 0 of 3 | 0 | – |
+| Harper's Bazaar | Harper's BAZAAR | 1,840,000 | 0 of 4 | 0 | – |
+| Business of Fashion | The Business of Fashion | 199,000 | 0 of 3 | 0 | – |
 
 ### Auction houses
 
 | Channel | Found as | Subscribers | Jewellery videos of all new (14d) | Views | Top video |
 |---|---|---|---|---|---|
-| Sotheby's | Sotheby's | 370,000 | 2 of 35 | 18,390 | [What Does a Chanel Cuff Have To Do With Monet: Inside the Pauline Kar…](https://www.youtube.com/watch?v=mPcYN5kRu6c) (16,952 views) |
-| Christie's | Christie's | 231,000 | 2 of 15 | 12,113 | [A set of Tiffany & Co. jewellery sells for over $1 million at Christi…](https://www.youtube.com/watch?v=APjzJbwHCEE) (11,545 views) |
-| Phillips | PHILLIPS | 19,600 | 0 of 0 | 0 | – |
-| Bonhams | Bonhams Auctioneers | 15,700 | 0 of 0 | 0 | – |
-| Saffronart | Saffronart  | 21,600 | 0 of 11 | 0 | – |
+| Christie's | Christie's | 232,000 | 2 of 14 | 12,992 | [A set of Tiffany & Co. jewellery sells for over $1 million at Christi…](https://www.youtube.com/watch?v=APjzJbwHCEE) (12,266 views) |
+| Sotheby's | Sotheby's | 371,000 | 1 of 21 | 4,832 | [What Does a Chanel Cuff Have To Do With Monet: Inside the Pauline Kar…](https://www.youtube.com/watch?v=7eotlRtDZII) (4,832 views) |
+| Phillips | PHILLIPS | 19,600 | 0 of 1 | 0 | – |
+| Bonhams | Bonhams Auctioneers | 15,700 | 0 of 1 | 0 | – |
+| Saffronart | Saffronart  | 21,600 | 0 of 2 | 0 | – |
 
 ## Coverage and data quality
 
-- **Google Trends**: 103 series; latest data 2026-12-13; 12 weeks of history; last run: 19 empty, 85 ok
-- **Wikipedia**: 8 series; latest data 2026-12-13; 12 weeks of history; last run: 8 ok
-- **YouTube channels**: 26 series; latest data 2026-12-14; 8 weeks of history; last run: 1 error, 25 ok — issues: RuntimeError: playlistItems HTTP 404: {
+- **Google Trends**: 103 series; latest data 2026-12-20; 12 weeks of history; last run: 31 empty, 73 ok
+- **Wikipedia**: 8 series; latest data 2026-12-19; 12 weeks of history; last run: 8 ok
+- **YouTube channels**: 26 series; latest data 2026-12-21; 9 weeks of history; last run: 1 error, 25 ok — issues: RuntimeError: playlistItems HTTP 404: {
   "error": {
     "code": 404,
     "message": "The playlist identified with the request's \u003ccod
 - **Reddit**: no usable data (REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set)
 - **GDELT news**: no usable data (RuntimeError: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com; 3 failures in a row (likely rate-limited); stopping GDELT for this run)
-- **Set aside**: 1 series is settling back after a one-off spike (last week was more than 4x their norm) and are left out of the tables above: YouTube channels, Houses (international), Boucheron
 
 Every number above comes from `data/trends.db`; the full per-series table is in `briefs/latest-signals.csv`. YouTube and Reddit snapshots only start accumulating from the first run, so their flags appear after about five weeks. GDELT counts news articles by the publisher's country, not the country an article is about; Mumbai, New York and London map to India, the United States and the United Kingdom.

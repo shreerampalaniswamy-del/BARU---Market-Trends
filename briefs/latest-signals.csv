@@ -1,138 +1,138 @@
 source,market,term,metric,current,previous,wow,z,streak,weeks,last_date,flagged,direction,low_level,stale,rolloff
-google_trends,France,Contemporary Art,interest_index,20.428571428571427,24.857142857142858,-0.17816091954022995,2.1414544739109034,-1,12,2026-12-13,False,,False,False,False
+google_trends,France,Contemporary Art,interest_index,18.714285714285715,18.571428571428573,0.007692307692307665,2.4566371005139116,3,12,2026-12-20,False,,False,False,False
 google_trends,France,High Jewellery,interest_index,0.0,0.0,,-0.31622776601683794,0,12,2026-12-13,False,,True,False,False
-google_trends,France,High Jewelry,interest_index,10.428571428571429,50.57142857142857,-0.7937853107344632,0.4010911495524301,-1,12,2026-12-13,False,,False,False,False
-google_trends,France,art contemporain,interest_index,50.285714285714285,59.42857142857143,-0.15384615384615385,-0.8062595693777027,-1,12,2026-12-13,False,,False,False,False
+google_trends,France,High Jewelry,interest_index,25.285714285714285,9.0,1.8095238095238093,9.456716050408296,2,12,2026-12-20,True,rising,False,False,False
+google_trends,France,art contemporain,interest_index,37.857142857142854,46.57142857142857,-0.18711656441717794,-2.0615190267066037,-1,12,2026-12-20,False,,False,False,False
 google_trends,France,art jewellery,interest_index,0.0,0.0,,-0.2805194805194805,0,12,2026-12-13,False,,True,False,False
-google_trends,France,haute joaillerie,interest_index,22.0,27.714285714285715,-0.20618556701030932,1.903684913512805,-1,12,2026-12-13,False,,False,False,False
-google_trends,Global,Amrapali,interest_index,21.285714285714285,27.0,-0.21164021164021163,2.084559894210861,-1,12,2026-12-13,False,,False,False,False
-google_trends,Global,Boucheron,interest_index,75.57142857142857,80.28571428571429,-0.0587188612099645,2.9580237828301006,-1,12,2026-12-13,False,,False,False,False
-google_trends,Global,Buccellati,interest_index,69.28571428571429,77.57142857142857,-0.1068139963167587,2.7907245943880064,-1,12,2026-12-13,False,,False,False,False
-google_trends,Global,Bulgari,interest_index,4.142857142857143,4.285714285714286,-0.033333333333333215,-0.26760009027217413,-3,12,2026-12-13,False,,True,False,False
-google_trends,Global,Cartier,interest_index,60.57142857142857,57.714285714285715,0.04950495049504955,0.6435417617526245,2,12,2026-12-13,False,,False,False,False
+google_trends,France,haute joaillerie,interest_index,27.428571428571427,25.857142857142858,0.06077348066298338,2.9266607671905556,2,12,2026-12-20,False,,False,False,False
+google_trends,Global,Amrapali,interest_index,73.28571428571429,63.57142857142857,0.15280898876404514,3.693824556753986,2,12,2026-12-20,False,,False,False,False
+google_trends,Global,Boucheron,interest_index,20.714285714285715,23.571428571428573,-0.12121212121212122,2.2834510850409084,-1,12,2026-12-20,False,,False,False,False
+google_trends,Global,Buccellati,interest_index,61.714285714285715,74.28571428571429,-0.1692307692307693,2.57360751112165,-1,12,2026-12-20,False,,False,False,False
+google_trends,Global,Bulgari,interest_index,4.142857142857143,4.0,0.03571428571428581,-0.22496388266618497,2,12,2026-12-20,False,,True,False,False
+google_trends,Global,Cartier,interest_index,84.0,79.71428571428571,0.05376344086021523,1.8072289156626513,3,12,2026-12-20,False,,False,False,False
 google_trends,Global,Colombian emerald,interest_index,14.285714285714286,0.0,,5.714285714285714,1,12,2026-12-13,False,,False,False,False
-google_trends,Global,Contemporary Art,interest_index,19.714285714285715,20.142857142857142,-0.02127659574468077,-0.4169591751910657,-1,12,2026-12-13,False,,False,False,False
+google_trends,Global,Contemporary Art,interest_index,21.857142857142858,23.714285714285715,-0.07831325301204817,-0.2913218146075892,-1,12,2026-12-20,False,,False,False,False
 google_trends,Global,Edmond Chin,interest_index,0.0,0.0,,-0.47133772768030474,0,12,2026-12-13,False,,True,False,False
 google_trends,Global,Gem Palace,interest_index,0.42857142857142855,0.0,,-0.2118726032312814,1,12,2026-11-29,False,,True,True,False
-google_trends,Global,Harry Winston,interest_index,24.857142857142858,27.857142857142858,-0.10769230769230764,2.085832737234057,-1,12,2026-12-13,False,,False,False,False
+google_trends,Global,Harry Winston,interest_index,30.857142857142858,30.142857142857142,0.02369668246445511,2.27868794513182,2,12,2026-12-20,False,,False,False,False
 google_trends,Global,Hazoorilal,interest_index,0.0,0.0,,-0.31622776601683794,0,12,2026-10-25,False,,True,True,False
-google_trends,Global,High Jewellery,interest_index,42.42857142857143,41.714285714285715,0.017123287671232834,2.658198139498725,2,12,2026-12-13,False,,False,False,False
-google_trends,Global,High Jewelry,interest_index,29.857142857142858,31.285714285714285,-0.045662100456621,3.003441795959009,-1,12,2026-12-13,False,,False,False,False
-google_trends,Global,JAR jewelry,interest_index,8.714285714285714,30.857142857142858,-0.7175925925925926,0.666127933044728,-1,12,2026-12-13,False,,False,False,False
+google_trends,Global,High Jewellery,interest_index,39.42857142857143,42.714285714285715,-0.07692307692307687,2.041957573814412,-1,12,2026-12-20,False,,False,False,False
+google_trends,Global,High Jewelry,interest_index,20.857142857142858,20.0,0.04285714285714293,2.4572956943526485,3,12,2026-12-20,False,,False,False,False
+google_trends,Global,JAR jewelry,interest_index,31.142857142857142,5.857142857142857,4.317073170731708,12.244155844155845,2,12,2026-12-20,True,rising,False,False,False
 google_trends,Global,Kashmir sapphire,interest_index,0.0,0.0,,-0.31622776601683794,0,12,2026-11-22,False,,True,True,False
 google_trends,Global,Michelle Ong,interest_index,0.0,0.0,,-0.31622776601683794,0,12,2026-11-22,False,,True,True,False
 google_trends,Global,Sabyasachi jewellery,interest_index,0.0,0.0,,-0.31622776601683794,0,12,2026-11-22,False,,True,True,False
-google_trends,Global,Tiffany,interest_index,30.142857142857142,29.0,0.039408866995073843,0.0700859676539075,3,12,2026-12-13,False,,False,False,False
-google_trends,Global,Van Cleef,interest_index,74.42857142857143,76.57142857142857,-0.027985074626865614,1.0296381832178585,-1,12,2026-12-13,False,,False,False,False
+google_trends,Global,Tiffany,interest_index,29.142857142857142,30.571428571428573,-0.04672897196261694,-0.017219522099772674,-1,12,2026-12-20,False,,False,False,False
+google_trends,Global,Van Cleef,interest_index,82.0,74.42857142857143,0.10172744721689053,2.2816572651235165,1,12,2026-12-20,False,,False,False,False
 google_trends,Global,Wallace Chan,interest_index,0.0,14.285714285714286,-1.0,-0.31622776601683794,-1,12,2026-12-13,False,,False,False,False
 google_trends,Global,Zoya jewellery,interest_index,0.0,0.0,,-0.31622776601683794,0,12,2026-11-22,False,,True,True,False
-google_trends,Global,art jewellery,interest_index,35.42857142857143,39.57142857142857,-0.10469314079422376,2.382260290081321,-1,12,2026-12-13,False,,False,False,False
-google_trends,Global,artist jewellery,interest_index,51.857142857142854,16.285714285714285,2.1842105263157894,10.760065827888722,2,12,2026-12-13,True,rising,False,False,False
-google_trends,Global,bespoke jewellery,interest_index,13.857142857142858,15.0,-0.07619047619047614,1.981478305399487,-1,12,2026-12-13,False,,False,False,False
-google_trends,Global,bridal jewellery,interest_index,78.42857142857143,78.0,0.005494505494505475,3.181390327345221,2,12,2026-12-13,False,,False,False,False
+google_trends,Global,art jewellery,interest_index,32.142857142857146,37.142857142857146,-0.13461538461538458,2.3267442119269734,-1,12,2026-12-20,False,,False,False,False
+google_trends,Global,artist jewellery,interest_index,14.285714285714286,53.142857142857146,-0.7311827956989247,0.6188543377963925,-1,12,2026-12-20,False,,False,False,False
+google_trends,Global,bespoke jewellery,interest_index,60.57142857142857,75.0,-0.19238095238095243,2.493079473416556,-1,12,2026-12-20,False,,False,False,False
+google_trends,Global,bridal jewellery,interest_index,65.42857142857143,82.28571428571429,-0.20486111111111116,2.4496671735540465,-1,12,2026-12-20,False,,False,False,False
 google_trends,Global,heirloom jewellery,interest_index,14.285714285714286,0.0,,5.714285714285714,1,12,2026-11-01,False,,False,True,False
 google_trends,Global,jadau,interest_index,1.0,0.0,,-0.07273238618387272,1,12,2026-12-13,False,,True,False,False
-google_trends,Global,jewellery auction,interest_index,71.57142857142857,77.42857142857143,-0.07564575645756466,2.8991434858628558,-1,12,2026-12-13,False,,False,False,False
+google_trends,Global,jewellery auction,interest_index,59.714285714285715,64.0,-0.0669642857142857,2.9293420289506193,-1,12,2026-12-20,False,,False,False,False
 google_trends,Global,jewellery investment,interest_index,0.2857142857142857,0.42857142857142855,-0.33333333333333337,-0.25680016795934174,-1,12,2026-11-29,False,,True,True,False
-google_trends,Global,kundan,interest_index,76.28571428571429,70.28571428571429,0.08536585365853666,3.4592232453305316,2,12,2026-12-13,False,,False,False,False
-google_trends,Global,lab grown diamond,interest_index,45.57142857142857,42.857142857142854,0.06333333333333346,0.7427609859157229,2,12,2026-12-13,False,,False,False,False
-google_trends,Global,natural pearls,interest_index,33.285714285714285,52.285714285714285,-0.36338797814207646,1.898230606390691,-1,12,2026-12-13,False,,False,False,False
-google_trends,Global,padparadscha,interest_index,36.42857142857143,31.142857142857142,0.16972477064220182,3.75266619580532,2,12,2026-12-13,False,,False,False,False
-google_trends,Global,polki,interest_index,77.71428571428571,87.57142857142857,-0.1125611745513867,2.7707330037135995,-1,12,2026-12-13,False,,False,False,False
+google_trends,Global,kundan,interest_index,20.571428571428573,21.571428571428573,-0.04635761589403975,2.1219981813596003,-1,12,2026-12-20,False,,False,False,False
+google_trends,Global,lab grown diamond,interest_index,59.0,45.57142857142857,0.2946708463949843,3.7167874396135274,2,12,2026-12-20,True,rising,False,False,False
+google_trends,Global,natural pearls,interest_index,22.285714285714285,59.57142857142857,-0.6258992805755396,0.9850836164409411,-1,12,2026-12-20,False,,False,False,False
+google_trends,Global,padparadscha,interest_index,43.57142857142857,37.57142857142857,0.15969581749049433,3.7177804278481483,2,12,2026-12-20,False,,False,False,False
+google_trends,Global,polki,interest_index,81.0,79.71428571428571,0.016129032258064502,3.2183825863971736,2,12,2026-12-20,False,,False,False,False
 google_trends,Global,sculptural jewellery,interest_index,0.0,0.0,,-0.31622776601683794,0,12,2026-12-13,False,,True,False,False
-google_trends,Global,temple jewellery,interest_index,0.0,0.8571428571428571,-1.0,-0.33661820996786335,-1,12,2026-12-13,False,,True,False,False
-google_trends,Hong Kong,Contemporary Art,interest_index,55.0,36.42857142857143,0.5098039215686274,4.9356333676353525,2,12,2026-12-13,True,rising,False,False,False
+google_trends,Global,temple jewellery,interest_index,14.285714285714286,14.285714285714286,0.0,3.1622776601683795,0,12,2026-12-20,False,,False,False,False
+google_trends,Hong Kong,Contemporary Art,interest_index,36.285714285714285,48.857142857142854,-0.2573099415204678,2.2672236323780313,-1,12,2026-12-20,False,,False,False,False
 google_trends,Hong Kong,High Jewellery,interest_index,0.0,14.285714285714286,-1.0,-0.31622776601683794,-1,12,2026-12-13,False,,False,False,False
 google_trends,Hong Kong,High Jewelry,interest_index,14.285714285714286,0.0,,5.714285714285714,1,12,2026-12-13,False,,False,False,False
 google_trends,Hong Kong,art jewellery,interest_index,0.0,0.0,,-0.31622776601683794,0,12,2026-11-22,False,,True,True,False
-google_trends,Hong Kong,當代藝術,interest_index,50.857142857142854,35.0,0.4530612244897958,4.738253587950253,2,12,2026-12-13,True,rising,False,False,False
+google_trends,Hong Kong,當代藝術,interest_index,0.0,61.285714285714285,-1.0,-0.31622776601683794,-1,12,2026-12-20,False,,False,False,False
 google_trends,Hong Kong,高級珠寶,interest_index,0.0,0.0,,-0.31622776601683794,0,12,2026-12-13,False,,True,False,False
-google_trends,India,Amrapali,interest_index,51.57142857142857,65.14285714285714,-0.20833333333333337,0.6650801253438501,-1,12,2026-12-13,False,,False,False,False
-google_trends,India,Boucheron,interest_index,32.857142857142854,50.142857142857146,-0.3447293447293448,1.9631347639620789,-1,12,2026-12-13,False,,False,False,False
-google_trends,India,Buccellati,interest_index,0.0,14.285714285714286,-1.0,-0.31622776601683794,-1,12,2026-12-13,False,,False,False,False
-google_trends,India,Bulgari,interest_index,17.571428571428573,18.857142857142858,-0.06818181818181812,0.7937312641344629,-2,12,2026-12-13,False,,False,False,False
-google_trends,India,Cartier,interest_index,35.57142857142857,37.57142857142857,-0.05323193916349811,0.30768311282901495,-2,12,2026-12-13,False,,False,False,False
-google_trends,India,Colombian emerald,interest_index,23.142857142857142,31.285714285714285,-0.26027397260273977,2.256913234174967,-1,12,2026-12-13,False,,False,False,False
-google_trends,India,Contemporary Art,interest_index,9.0,8.0,0.125,3.168831168831169,3,12,2026-12-13,False,,True,False,False
+google_trends,India,Amrapali,interest_index,72.42857142857143,52.285714285714285,0.38524590163934436,2.443141155228239,1,12,2026-12-20,True,rising,False,False,False
+google_trends,India,Boucheron,interest_index,39.0,43.714285714285715,-0.10784313725490202,2.7871447220503653,-1,12,2026-12-20,False,,False,False,False
+google_trends,India,Buccellati,interest_index,0.0,28.285714285714285,-1.0,-0.31622776601683794,-1,12,2026-12-20,False,,False,False,False
+google_trends,India,Bulgari,interest_index,16.285714285714285,17.428571428571427,-0.06557377049180324,0.7250500967207824,-1,12,2026-12-20,False,,False,False,False
+google_trends,India,Cartier,interest_index,40.42857142857143,36.285714285714285,0.11417322834645671,1.0949939929318462,1,12,2026-12-20,False,,False,False,False
+google_trends,India,Colombian emerald,interest_index,47.714285714285715,6.857142857142857,5.958333333333334,18.836363636363636,2,12,2026-12-20,True,rising,False,False,False
+google_trends,India,Contemporary Art,interest_index,26.714285714285715,32.714285714285715,-0.1834061135371179,2.1544750889308046,-1,12,2026-12-20,False,,False,False,False
 google_trends,India,Edmond Chin,interest_index,0.0,0.0,,-0.31622776601683794,0,12,2026-12-13,False,,True,False,False
-google_trends,India,Gem Palace,interest_index,62.714285714285715,60.57142857142857,0.03537735849056611,3.2853379936419134,2,12,2026-12-13,False,,False,False,False
-google_trends,India,Harry Winston,interest_index,7.714285714285714,8.857142857142858,-0.12903225806451613,0.7711814161883913,-1,12,2026-12-13,False,,True,False,False
-google_trends,India,Hazoorilal,interest_index,13.142857142857142,14.285714285714286,-0.08000000000000007,1.9139023544115885,-1,12,2026-12-13,False,,False,False,False
-google_trends,India,High Jewellery,interest_index,38.57142857142857,19.571428571428573,0.970802919708029,5.818394226033492,2,12,2026-12-13,True,rising,False,False,False
-google_trends,India,High Jewelry,interest_index,9.571428571428571,10.285714285714286,-0.06944444444444453,2.9207147833499616,-1,12,2026-12-13,False,,False,False,False
-google_trends,India,JAR jewelry,interest_index,39.714285714285715,35.57142857142857,0.11646586345381538,3.5674047981578223,2,12,2026-12-13,False,,False,False,False
-google_trends,India,Kashmir sapphire,interest_index,4.714285714285714,5.428571428571429,-0.13157894736842102,0.6883599247470422,-1,12,2026-12-13,False,,True,False,False
+google_trends,India,Gem Palace,interest_index,38.714285714285715,64.28571428571429,-0.3977777777777778,1.7786055017524818,-1,12,2026-12-20,False,,False,False,False
+google_trends,India,Harry Winston,interest_index,46.857142857142854,66.71428571428571,-0.29764453961456105,2.126919514044728,-1,12,2026-12-20,False,,False,False,False
+google_trends,India,Hazoorilal,interest_index,60.42857142857143,65.57142857142857,-0.07843137254901955,2.8894537051734606,-1,12,2026-12-20,False,,False,False,False
+google_trends,India,High Jewellery,interest_index,18.0,36.57142857142857,-0.5078125,1.1248023720836156,-1,12,2026-12-20,False,,False,False,False
+google_trends,India,High Jewelry,interest_index,34.285714285714285,57.857142857142854,-0.40740740740740744,1.7451087828336613,-1,12,2026-12-20,False,,False,False,False
+google_trends,India,JAR jewelry,interest_index,13.285714285714286,60.857142857142854,-0.7816901408450704,0.44316426364331524,-1,12,2026-12-20,False,,False,False,False
+google_trends,India,Kashmir sapphire,interest_index,34.0,48.142857142857146,-0.2937685459940653,2.1404021788854815,-1,12,2026-12-20,False,,False,False,False
 google_trends,India,Michelle Ong,interest_index,0.0,0.0,,-0.31622776601683794,0,12,2026-12-13,False,,True,False,False
-google_trends,India,Sabyasachi jewellery,interest_index,11.285714285714286,13.285714285714286,-0.15053763440860213,1.3230915012133844,-2,12,2026-12-13,False,,False,False,False
-google_trends,India,Tiffany,interest_index,39.57142857142857,34.714285714285715,0.13991769547325084,0.41995387458913275,2,12,2026-12-13,False,,False,False,False
-google_trends,India,Van Cleef,interest_index,64.0,64.85714285714286,-0.013215859030837107,0.4904303295177194,-1,12,2026-12-13,False,,False,False,False
-google_trends,India,Wallace Chan,interest_index,0.0,1.1428571428571428,-1.0,-0.34317721040052696,-1,12,2026-12-06,False,,True,False,False
-google_trends,India,Zoya jewellery,interest_index,74.85714285714286,59.857142857142854,0.2505966587112174,4.033979497279233,2,12,2026-12-13,True,rising,False,False,False
-google_trends,India,art jewellery,interest_index,57.285714285714285,59.42857142857143,-0.0360576923076924,1.0327975476621092,-1,12,2026-12-13,False,,False,False,False
-google_trends,India,artist jewellery,interest_index,44.0,33.857142857142854,0.2995780590717301,4.204361564215428,2,12,2026-12-13,True,rising,False,False,False
-google_trends,India,bespoke jewellery,interest_index,14.285714285714286,0.0,,5.714285714285714,1,12,2026-12-13,False,,False,False,False
-google_trends,India,bridal jewellery,interest_index,64.85714285714286,71.14285714285714,-0.08835341365461835,-0.11942274070820613,-3,12,2026-12-13,False,,False,False,False
-google_trends,India,fancy colour diamond,interest_index,9.571428571428571,0.0,,3.8285714285714283,1,12,2026-12-06,False,,True,False,False
-google_trends,India,heirloom jewellery,interest_index,14.285714285714286,0.0,,5.714285714285714,1,12,2026-12-06,False,,False,False,False
-google_trends,India,jadau,interest_index,54.42857142857143,61.42857142857143,-0.11395348837209307,0.8473198194957566,-1,12,2026-12-13,False,,False,False,False
-google_trends,India,jewellery auction,interest_index,29.714285714285715,48.57142857142857,-0.388235294117647,1.8117990829435302,-1,12,2026-12-13,False,,False,False,False
-google_trends,India,jewellery investment,interest_index,73.85714285714286,81.57142857142857,-0.09457092819614699,2.8333121732787094,-1,12,2026-12-13,False,,False,False,False
-google_trends,India,kundan,interest_index,67.14285714285714,73.42857142857143,-0.08560311284046696,-0.5276658116526207,-2,12,2026-12-13,False,,False,False,False
-google_trends,India,lab grown diamond,interest_index,60.714285714285715,56.285714285714285,0.07868020304568524,0.42452551649470555,1,12,2026-12-13,False,,False,False,False
-google_trends,India,natural pearls,interest_index,2.7142857142857144,5.142857142857143,-0.4722222222222222,0.22447198087216075,-1,12,2026-12-13,False,,True,False,False
-google_trends,India,padparadscha,interest_index,12.857142857142858,28.0,-0.5408163265306123,1.2810451337620885,-1,12,2026-12-13,False,,False,False,False
-google_trends,India,polki,interest_index,58.42857142857143,61.857142857142854,-0.0554272517321015,-0.0035338704334535328,-2,12,2026-12-13,False,,False,False,False
-google_trends,India,sculptural jewellery,interest_index,0.0,0.0,,-0.31622776601683794,0,12,2026-12-06,False,,True,False,False
-google_trends,India,temple jewellery,interest_index,56.142857142857146,63.285714285714285,-0.1128668171557562,-0.4586425453418049,-2,12,2026-12-13,False,,False,False,False
-google_trends,Italy,Contemporary Art,interest_index,19.428571428571427,19.714285714285715,-0.014492753623188581,2.4537759857082206,-1,12,2026-12-13,False,,False,False,False
+google_trends,India,Sabyasachi jewellery,interest_index,81.85714285714286,66.71428571428571,0.22698072805139202,3.951831354334617,2,12,2026-12-20,True,rising,False,False,False
+google_trends,India,Tiffany,interest_index,30.714285714285715,39.285714285714285,-0.21818181818181814,-0.9054734531464984,-1,12,2026-12-20,False,,False,False,False
+google_trends,India,Van Cleef,interest_index,65.28571428571429,62.285714285714285,0.048165137614679,1.176655970431433,1,12,2026-12-20,False,,False,False,False
+google_trends,India,Wallace Chan,interest_index,0.0,1.1428571428571428,-1.0,-0.34317721040052696,-1,12,2026-12-06,False,,True,True,False
+google_trends,India,Zoya jewellery,interest_index,60.714285714285715,70.57142857142857,-0.13967611336032382,2.6764135419360313,-1,12,2026-12-20,False,,False,False,False
+google_trends,India,art jewellery,interest_index,53.857142857142854,60.285714285714285,-0.10663507109004744,0.5836517678244313,-1,12,2026-12-20,False,,False,False,False
+google_trends,India,artist jewellery,interest_index,11.0,28.0,-0.6071428571428572,1.0503279371273548,-1,12,2026-12-20,False,,False,False,False
+google_trends,India,bespoke jewellery,interest_index,14.0,14.285714285714286,-0.020000000000000018,3.0927075516446747,-1,12,2026-12-20,False,,False,False,False
+google_trends,India,bridal jewellery,interest_index,57.857142857142854,64.42857142857143,-0.1019955654101996,-0.7030681250251848,-4,12,2026-12-20,False,,False,False,False
+google_trends,India,fancy colour diamond,interest_index,9.571428571428571,0.0,,3.8285714285714283,1,12,2026-12-06,False,,True,True,False
+google_trends,India,heirloom jewellery,interest_index,14.285714285714286,0.0,,5.714285714285714,1,12,2026-12-06,False,,False,True,False
+google_trends,India,jadau,interest_index,39.285714285714285,42.714285714285715,-0.08026755852842815,0.5770473273437559,-1,12,2026-12-20,False,,False,False,False
+google_trends,India,jewellery auction,interest_index,22.428571428571427,46.714285714285715,-0.5198776758409787,1.3538803438029756,-1,12,2026-12-20,False,,False,False,False
+google_trends,India,jewellery investment,interest_index,69.28571428571429,72.14285714285714,-0.03960396039603942,3.024515069032332,-1,12,2026-12-20,False,,False,False,False
+google_trends,India,kundan,interest_index,66.0,69.71428571428571,-0.05327868852459006,-1.05911330049261,-3,12,2026-12-20,False,,False,False,False
+google_trends,India,lab grown diamond,interest_index,54.714285714285715,60.857142857142854,-0.10093896713615014,-0.4317235848782819,-1,12,2026-12-20,False,,False,False,False
+google_trends,India,natural pearls,interest_index,27.285714285714285,13.142857142857142,1.0760869565217392,6.905451977476385,2,12,2026-12-20,True,rising,False,False,False
+google_trends,India,padparadscha,interest_index,14.285714285714286,11.714285714285714,0.21951219512195141,3.925852022013915,2,12,2026-12-20,True,rising,False,False,False
+google_trends,India,polki,interest_index,64.57142857142857,62.857142857142854,0.027272727272727337,0.2209417563948261,2,12,2026-12-20,False,,False,False,False
+google_trends,India,sculptural jewellery,interest_index,0.0,0.0,,-0.31622776601683794,0,12,2026-12-06,False,,True,True,False
+google_trends,India,temple jewellery,interest_index,53.285714285714285,60.857142857142854,-0.12441314553990612,-1.7294900221729494,-3,12,2026-12-20,False,,False,False,False
+google_trends,Italy,Contemporary Art,interest_index,24.285714285714285,27.857142857142858,-0.1282051282051283,2.3710362779091914,-1,12,2026-12-20,False,,False,False,False
 google_trends,Italy,High Jewellery,interest_index,0.0,0.0,,0.0,0,12,2026-11-08,False,,True,True,False
-google_trends,Italy,High Jewelry,interest_index,27.857142857142858,9.428571428571429,1.9545454545454546,9.961174629530394,2,12,2026-12-13,True,rising,False,False,False
-google_trends,Italy,alta gioielleria,interest_index,10.285714285714286,7.0,0.4693877551020409,1.9026500075017263,2,12,2026-12-13,False,,False,False,False
+google_trends,Italy,High Jewelry,interest_index,0.0,14.285714285714286,-1.0,-0.31622776601683794,-1,12,2026-12-20,False,,False,False,False
+google_trends,Italy,alta gioielleria,interest_index,70.71428571428571,48.57142857142857,0.4558823529411764,4.7480668985763455,2,12,2026-12-20,True,rising,False,False,False
 google_trends,Italy,art jewellery,interest_index,0.0,0.0,,-0.31622776601683794,0,12,2026-10-12,False,,True,True,False
-google_trends,Italy,arte contemporanea,interest_index,47.714285714285715,53.142857142857146,-0.10215053763440862,-0.0561192736943163,-1,12,2026-12-13,False,,False,False,False
-google_trends,London,Contemporary Art,interest_index,19.714285714285715,20.142857142857142,-0.02127659574468077,-0.4169591751910657,-1,12,2026-12-13,False,,False,False,False
-google_trends,London,High Jewellery,interest_index,42.42857142857143,41.714285714285715,0.017123287671232834,2.658198139498725,2,12,2026-12-13,False,,False,False,False
-google_trends,London,High Jewelry,interest_index,29.857142857142858,31.285714285714285,-0.045662100456621,3.003441795959009,-1,12,2026-12-13,False,,False,False,False
-google_trends,London,art jewellery,interest_index,35.42857142857143,39.57142857142857,-0.10469314079422376,2.382260290081321,-1,12,2026-12-13,False,,False,False,False
-google_trends,Mumbai,Contemporary Art,interest_index,34.57142857142857,38.42857142857143,-0.10037174721189601,2.813133992856108,-1,12,2026-12-13,False,,False,False,False
-google_trends,Mumbai,High Jewellery,interest_index,49.57142857142857,9.857142857142858,4.028985507246376,17.177125609146497,2,12,2026-12-13,True,rising,False,False,False
-google_trends,Mumbai,High Jewelry,interest_index,14.285714285714286,0.0,,5.714285714285714,1,12,2026-12-06,False,,False,False,False
-google_trends,Mumbai,art jewellery,interest_index,28.714285714285715,31.142857142857142,-0.07798165137614677,2.5962217821183304,-1,12,2026-12-13,False,,False,False,False
-google_trends,New York,Contemporary Art,interest_index,28.142857142857142,31.714285714285715,-0.11261261261261268,1.79103507522145,-1,12,2026-12-13,False,,False,False,False
+google_trends,Italy,arte contemporanea,interest_index,30.571428571428573,36.0,-0.1507936507936507,-0.6451640016345324,-2,12,2026-12-20,False,,False,False,False
+google_trends,London,Contemporary Art,interest_index,21.857142857142858,23.714285714285715,-0.07831325301204817,-0.2913218146075892,-1,12,2026-12-20,False,,False,False,False
+google_trends,London,High Jewellery,interest_index,39.42857142857143,42.714285714285715,-0.07692307692307687,2.041957573814412,-1,12,2026-12-20,False,,False,False,False
+google_trends,London,High Jewelry,interest_index,20.857142857142858,20.0,0.04285714285714293,2.4572956943526485,3,12,2026-12-20,False,,False,False,False
+google_trends,London,art jewellery,interest_index,32.142857142857146,37.142857142857146,-0.13461538461538458,2.3267442119269734,-1,12,2026-12-20,False,,False,False,False
+google_trends,Mumbai,Contemporary Art,interest_index,46.285714285714285,32.142857142857146,0.4399999999999997,4.6928200476898745,2,12,2026-12-20,True,rising,False,False,False
+google_trends,Mumbai,High Jewellery,interest_index,3.857142857142857,8.857142857142858,-0.564516129032258,0.3802590608363506,-1,12,2026-12-20,False,,True,False,False
+google_trends,Mumbai,High Jewelry,interest_index,14.285714285714286,0.0,,5.714285714285714,1,12,2026-12-06,False,,False,True,False
+google_trends,Mumbai,art jewellery,interest_index,32.285714285714285,34.0,-0.050420168067226934,2.730518279672444,-1,12,2026-12-20,False,,False,False,False
+google_trends,New York,Contemporary Art,interest_index,30.142857142857142,33.857142857142854,-0.10970464135021085,1.9194566886516273,-1,12,2026-12-20,False,,False,False,False
 google_trends,New York,High Jewellery,interest_index,0.0,0.0,,-0.31622776601683794,0,12,2026-11-22,False,,True,True,False
-google_trends,New York,High Jewelry,interest_index,19.571428571428573,21.714285714285715,-0.09868421052631571,2.0419670396147005,-1,12,2026-12-13,False,,False,False,False
+google_trends,New York,High Jewelry,interest_index,27.428571428571427,31.142857142857142,-0.11926605504587162,2.318819036442945,-1,12,2026-12-20,False,,False,False,False
 google_trends,New York,art jewellery,interest_index,0.0,0.0,,-0.31622776601683794,0,12,2026-11-08,False,,True,True,False
-wikipedia,en-wiki,Contemporary art,pageviews,221.28571428571428,224.28571428571428,-0.013375796178343946,-0.36912809403642116,-1,12,2026-12-13,False,,False,False,False
-wikipedia,en-wiki,High culture,pageviews,162.57142857142858,175.0,-0.07102040816326527,-0.6811583413980495,-1,12,2026-12-13,False,,False,False,False
-wikipedia,en-wiki,Jewellery,pageviews,274.7142857142857,305.7142857142857,-0.1014018691588785,-0.9590973201692532,-1,12,2026-12-13,False,,False,False,False
-wikipedia,fr-wiki,Art contemporain,pageviews,64.42857142857143,79.0,-0.1844484629294756,-0.34652305740326245,-1,12,2026-12-13,False,,False,False,False
-wikipedia,fr-wiki,Joaillerie,pageviews,30.857142857142858,29.571428571428573,0.04347826086956519,-0.21298701298701345,1,12,2026-12-13,False,,False,False,False
-wikipedia,it-wiki,Arte contemporanea,pageviews,21.857142857142858,25.285714285714285,-0.13559322033898302,-1.5532467532467529,-1,12,2026-12-13,False,,False,False,False
-wikipedia,it-wiki,Gioielleria,pageviews,7.142857142857143,8.714285714285714,-0.18032786885245888,-0.5246753246753245,-1,12,2026-12-13,False,,True,False,False
-wikipedia,zh-wiki,當代藝術,pageviews,14.571428571428571,13.285714285714286,0.09677419354838701,-0.4653528739000058,1,12,2026-12-13,False,,True,False,False
-youtube_channel,Auction houses,Bonhams,views_sum,0.0,0.0,,0.0,0,8,2026-12-14,False,,True,False,False
-youtube_channel,Auction houses,Christie's,views_sum,12113.0,0.0,,2.6582664185536324,1,8,2026-12-14,False,,False,False,False
-youtube_channel,Auction houses,Phillips,views_sum,0.0,0.0,,-0.6308108996404841,0,8,2026-12-14,False,,True,False,False
-youtube_channel,Auction houses,Saffronart,views_sum,0.0,0.0,,0.0,0,8,2026-12-14,False,,True,False,False
-youtube_channel,Auction houses,Sotheby's,views_sum,18390.0,65264.0,-0.7182213777886737,-0.4397020710963904,-1,8,2026-12-14,False,,False,False,False
-youtube_channel,Houses (Hong Kong),Wallace Chan,views_sum,0.0,0.0,,0.0,0,8,2026-12-14,False,,True,False,False
-youtube_channel,Houses (India),Amrapali Jewels,views_sum,0.0,0.0,,0.0,0,8,2026-12-14,False,,True,False,False
-youtube_channel,Houses (India),Gem Palace,views_sum,0.0,0.0,,-0.41828571428571426,0,8,2026-12-14,False,,True,False,False
-youtube_channel,Houses (India),Hazoorilal Legacy,views_sum,0.0,231.0,-1.0,-1.1171428571428572,-1,8,2026-12-14,False,,True,False,False
-youtube_channel,Houses (India),Sabyasachi Jewellery,views_sum,0.0,0.0,,0.0,0,8,2026-12-14,False,,True,False,False
-youtube_channel,Houses (India),Zoya,views_sum,0.0,0.0,,-0.4084809416282241,0,8,2026-12-14,False,,True,False,False
-youtube_channel,Houses (international),Boucheron,views_sum,7921.0,32772.0,-0.758299768094715,-0.3836888124790566,-1,8,2026-12-14,False,,False,False,True
-youtube_channel,Houses (international),Buccellati,views_sum,675.0,921.0,-0.2671009771986971,-0.030453038332012492,-1,8,2026-12-14,False,,True,False,False
-youtube_channel,Houses (international),Bulgari,views_sum,0.0,0.0,,-0.6044435838690855,0,8,2026-12-14,False,,True,False,False
-youtube_channel,Houses (international),Cartier,views_sum,0.0,0.0,,-0.6857705301379236,0,8,2026-12-14,False,,True,False,False
-youtube_channel,Houses (international),Chopard,views_sum,0.0,0.0,,-0.7228571428571429,0,8,2026-12-14,False,,True,False,False
+wikipedia,en-wiki,Contemporary art,pageviews,190.28571428571428,227.14285714285714,-0.1622641509433963,-1.6120906801007562,-1,12,2026-12-19,False,,False,False,False
+wikipedia,en-wiki,High culture,pageviews,168.71428571428572,166.71428571428572,0.011996572407883432,-0.23453356385777605,1,12,2026-12-19,False,,False,False,False
+wikipedia,en-wiki,Jewellery,pageviews,298.7142857142857,280.7142857142857,0.06412213740458017,-0.08534850640113743,1,12,2026-12-19,False,,False,False,False
+wikipedia,fr-wiki,Art contemporain,pageviews,63.857142857142854,63.857142857142854,0.0,-0.3468030426788623,0,12,2026-12-19,False,,False,False,False
+wikipedia,fr-wiki,Joaillerie,pageviews,31.285714285714285,30.285714285714285,0.03301886792452824,-0.09870129870129887,1,12,2026-12-19,False,,False,False,False
+wikipedia,it-wiki,Arte contemporanea,pageviews,25.571428571428573,21.714285714285715,0.17763157894736836,-0.6675324675324674,1,12,2026-12-19,False,,False,False,False
+wikipedia,it-wiki,Gioielleria,pageviews,7.0,7.0,0.0,-0.43896103896103894,0,12,2026-12-19,False,,True,False,False
+wikipedia,zh-wiki,當代藝術,pageviews,13.857142857142858,15.571428571428571,-0.11009174311926606,-0.32398343059396145,-1,12,2026-12-19,False,,True,False,False
+youtube_channel,Auction houses,Bonhams,views_sum,0.0,0.0,,0.0,0,9,2026-12-21,False,,True,False,False
+youtube_channel,Auction houses,Christie's,views_sum,12992.0,12113.0,0.07256666391480238,2.0032828852525197,2,9,2026-12-21,False,,False,False,False
+youtube_channel,Auction houses,Phillips,views_sum,0.0,0.0,,-0.5759201589244263,0,9,2026-12-21,False,,True,False,False
+youtube_channel,Auction houses,Saffronart,views_sum,0.0,0.0,,0.0,0,9,2026-12-21,False,,True,False,False
+youtube_channel,Auction houses,Sotheby's,views_sum,4832.0,18390.0,-0.7372485046220771,-1.0083080867072052,-2,9,2026-12-21,False,,False,False,False
+youtube_channel,Houses (Hong Kong),Wallace Chan,views_sum,0.0,0.0,,0.0,0,9,2026-12-21,False,,True,False,False
+youtube_channel,Houses (India),Amrapali Jewels,views_sum,0.0,0.0,,0.0,0,9,2026-12-21,False,,True,False,False
+youtube_channel,Houses (India),Gem Palace,views_sum,0.0,0.0,,-0.366,0,9,2026-12-21,False,,True,False,False
+youtube_channel,Houses (India),Hazoorilal Legacy,views_sum,150.0,0.0,,-0.3775,1,9,2026-12-21,False,,True,False,False
+youtube_channel,Houses (India),Sabyasachi Jewellery,views_sum,0.0,0.0,,0.0,0,9,2026-12-21,False,,True,False,False
+youtube_channel,Houses (India),Zoya,views_sum,0.0,0.0,,-0.37817546667386387,0,9,2026-12-21,False,,True,False,False
+youtube_channel,Houses (international),Boucheron,views_sum,7387.0,7921.0,-0.0674157303370787,-0.40447723414972425,-2,9,2026-12-21,False,,False,False,False
+youtube_channel,Houses (international),Buccellati,views_sum,0.0,675.0,-1.0,-1.2590174631579765,-2,9,2026-12-21,False,,True,False,False
+youtube_channel,Houses (international),Bulgari,views_sum,1767.0,0.0,,1.4532612350686616,1,9,2026-12-21,False,,False,False,False
+youtube_channel,Houses (international),Cartier,views_sum,0.0,0.0,,-0.6234174054387802,0,9,2026-12-21,False,,True,False,False
+youtube_channel,Houses (international),Chopard,views_sum,0.0,0.0,,-0.6325,0,9,2026-12-21,False,,True,False,False
 youtube_channel,Houses (international),Graff,views_sum,0.0,0.0,,,0,3,2026-11-02,False,,True,True,False
-youtube_channel,Houses (international),Harry Winston,views_sum,0.0,0.0,,-0.408248290463863,0,8,2026-12-14,False,,True,False,False
-youtube_channel,Houses (international),Messika,views_sum,30982.0,616.0,49.29545454545455,9.015250606800523,1,8,2026-12-14,True,rising,False,False,False
-youtube_channel,Houses (international),Tiffany & Co.,views_sum,0.0,0.0,,-0.6210865292386433,0,8,2026-12-14,False,,True,False,False
-youtube_channel,Houses (international),Van Cleef & Arpels,views_sum,0.0,0.0,,-0.820708260235236,0,8,2026-12-14,False,,True,False,False
-youtube_channel,Media and publications,Business of Fashion,views_sum,0.0,0.0,,0.0,0,8,2026-12-14,False,,True,False,False
-youtube_channel,Media and publications,FashionTV,views_sum,0.0,0.0,,-0.43533945489316467,0,8,2026-12-14,False,,True,False,False
-youtube_channel,Media and publications,Harper's Bazaar,views_sum,161968.0,118170.0,0.37063552509097053,3.513118172380961,2,8,2026-12-14,True,rising,False,False,False
-youtube_channel,Media and publications,Vogue,views_sum,0.0,0.0,,0.0,0,8,2026-12-14,False,,True,False,False
-youtube_channel,Media and publications,Vogue India,views_sum,0.0,0.0,,-0.6316402643336638,0,8,2026-12-14,False,,True,False,False
+youtube_channel,Houses (international),Harry Winston,views_sum,831.0,0.0,,-0.19424671205541116,1,9,2026-12-21,False,,True,False,False
+youtube_channel,Houses (international),Messika,views_sum,35417.0,30982.0,0.14314763411012854,2.9871511407189657,2,9,2026-12-21,False,,False,False,False
+youtube_channel,Houses (international),Tiffany & Co.,views_sum,3000666.0,0.0,,2572.5162923819144,1,9,2026-12-21,False,,False,False,False
+youtube_channel,Houses (international),Van Cleef & Arpels,views_sum,0.0,0.0,,-0.7372912497678904,0,9,2026-12-21,False,,True,False,False
+youtube_channel,Media and publications,Business of Fashion,views_sum,0.0,0.0,,0.0,0,9,2026-12-21,False,,True,False,False
+youtube_channel,Media and publications,FashionTV,views_sum,2095.0,0.0,,0.11256746984742466,1,9,2026-12-21,False,,False,False,False
+youtube_channel,Media and publications,Harper's Bazaar,views_sum,0.0,161968.0,-1.0,-0.6311661634622877,-1,9,2026-12-21,False,,False,False,False
+youtube_channel,Media and publications,Vogue,views_sum,0.0,0.0,,0.0,0,9,2026-12-21,False,,True,False,False
+youtube_channel,Media and publications,Vogue India,views_sum,0.0,0.0,,-0.5766414094888309,0,9,2026-12-21,False,,True,False,False
